@@ -1,0 +1,4 @@
+id_status_transaction,status_transaction
+1,pending
+2,failed
+3,completed
